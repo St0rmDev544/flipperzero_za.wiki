@@ -8,6 +8,6 @@ Flipper Zero is a portable multi-tool for pentesters and geeks in a toy-like bod
 
 All devices are brand new and sealed in the box. All warrenty applies as per normal.
 
-## In Stock (Yes/No): **YES**
+## In Stock (Yes/No): **RESTOCKING**
 
 ![](https://img.gumtree.co.za/api/v1/za-ads/images/92/922a02a3-88fe-431b-9ebe-4a4e9d145bea?rule=s-I3.auto)
